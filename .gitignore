@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+*.egg-info/
+build/
+install/
+log/
+dataset/
+runs/
+yolov8n.pt
